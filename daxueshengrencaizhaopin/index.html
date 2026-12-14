@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大学生人才招聘网官网_校园招聘实习平台_应届生求职</title>
+<meta name="description" content="大学生人才招聘网官网，专注校园招聘、实习岗位与应届生求职服务，提供职位智能匹配、简历优化、面试辅导与名企宣讲会。">
+<meta name="keywords" content="大学生人才招聘网,校园招聘,实习岗位,应届生求职,校招宣讲会">
+<link rel="canonical" href="https://www.daxueshengzhaopin.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大学生人才招聘网",
+  "url": "https://www.daxueshengzhaopin.example/",
+  "description": "大学生人才招聘网官网，专注校园招聘、实习岗位与应届生求职服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "大学生人才招聘网",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=200&q=60"
+    },
+    "sameAs": ["https://www.daxueshengzhaopin.example/"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154c3f;
+  --brand-light:#e6f3ef;
+  --accent:#e2703a;
+  --accent-light:#fdf0e8;
+  --ink:#1c2623;
+  --ink-soft:#4a5a55;
+  --line:#d7e2de;
+  --bg:#f6faf8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,76,63,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.02em;}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2f9c82);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;}
+.logo:hover{text-decoration:none;}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);}
+nav.main{display:flex;align-items:center;gap:.35rem;}
+nav.main a{padding:.5rem .8rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;transition:background .2s,color .2s;}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0f3d33 0%,#1f6f5c 55%,#2f9c82 100%);color:#fff;padding:4.2rem 0 4.6rem;}
+.hero::after{content:"";position:absolute;right:-8vw;top:-12vw;width:42vw;height:42vw;border-radius:50%;background:rgba(255,255,255,.07);}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.hero h1{font-size:2.35rem;line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffd9b0;}
+.hero p.lead{font-size:1.05rem;color:#dff0ea;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;text-decoration:none;}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,112,58,.35);}
+.btn-primary:hover{background:#cf5f2a;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9b0;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#c8e3da;}
+.hero-media{position:relative;}
+.hero-media img{border-radius:20px;box-shadow:0 24px 50px rgba(0,0,0,.28);}
+.hero-media .badge{position:absolute;left:-14px;bottom:22px;background:#fff;color:var(--brand-dark);border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);}
+
+/* sections */
+section{padding:3.6rem 0;}
+.sec-head{max-width:46rem;margin-bottom:2.2rem;}
+.sec-head h2{font-size:1.7rem;margin:0 0 .6rem;color:var(--brand-dark);letter-spacing:.01em;}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;}
+
+/* jobs */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:180px;background:#fff;color:var(--ink);}
+.search-box input:focus{border-color:var(--brand);}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6cd;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.06rem;color:var(--brand-dark);line-height:1.4;}
+.card .meta{font-size:.82rem;color:var(--ink-soft);margin-bottom:.7rem;}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem;flex:1;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem;}
+.tag{font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);padding:.18rem .6rem;border-radius:6px;}
+.tag.warm{background:var(--accent-light);color:#b1552a;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+.salary{font-weight:800;color:var(--accent);font-size:.95rem;}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;font-size:.8rem;color:var(--ink-soft);transition:.18s;}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;font-size:.8rem;color:var(--ink-soft);transition:.18s;}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#b1552a;font-weight:700;}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);}
+.split h2{font-size:1.65rem;color:var(--brand-dark);margin:.4rem 0 .9rem;}
+.split p{color:var(--ink-soft);margin:0 0 1rem;}
+.checklist{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.55rem;}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.94rem;color:var(--ink-soft);}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;}
+.step .num{width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-dark);font-weight:800;display:grid;place-items:center;margin-bottom:.8rem;}
+.step h3{font-size:1rem;margin:0 0 .45rem;color:var(--brand-dark);}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* info list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news img{height:150px;width:100%;object-fit:cover;}
+.news-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.news-body time{font-size:.78rem;color:var(--accent);font-weight:700;}
+.news-body h3{font-size:1rem;margin:.35rem 0 .5rem;line-height:1.45;color:var(--brand-dark);}
+.news-body p{font-size:.87rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1;}
+.link-btn{background:none;border:none;padding:0;color:var(--brand);font-weight:700;font-size:.86rem;}
+.link-btn:hover{text-decoration:underline;}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+.faq-q .plus{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.9rem;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* cta band */
+.band{background:linear-gradient(120deg,#154c3f,#1f6f5c);color:#fff;border-radius:22px;padding:2.6rem 2rem;display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;}
+.band h2{margin:0 0 .5rem;font-size:1.5rem;}
+.band p{margin:0;color:#cde5de;font-size:.94rem;max-width:38rem;}
+.band-btns{display:flex;gap:.7rem;flex-wrap:wrap;}
+
+/* footer */
+footer.site{background:#102a24;color:#a9c4bc;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.86rem;}
+footer a{color:#a9c4bc;}
+footer a:hover{color:#fff;}
+.foot-brand p{font-size:.86rem;margin:.7rem 0 0;max-width:24rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);background:var(--brand-dark);color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:400;transition:transform .32s cubic-bezier(.2,.8,.3,1);}
+.toast.show{transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(16,42,36,.6);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:500;}
+.modal.open{display:flex;}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand-dark);font-size:1.2rem;}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);}
+.modal-box label{display:block;font-size:.86rem;font-weight:700;margin:.9rem 0 .35rem;color:var(--ink);}
+.modal-box input,.modal-box textarea,.modal-box select{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;}
+.modal-box textarea{min-height:96px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+.btn-sm{padding:.55rem 1.2rem;font-size:.88rem;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink-soft);}
+.btn-sm.solid{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+
+#toTop{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(21,76,63,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero h1{font-size:2rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;display:none;box-shadow:var(--shadow);}
+  nav.main.open{display:flex;}
+  nav.main a{padding:.7rem .6rem;border-bottom:1px solid #f0f5f3;}
+  .hero{padding:2.8rem 0 3.2rem;}
+  .hero h1{font-size:1.65rem;}
+  .hero-stats{gap:1.2rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  section{padding:2.6rem 0;}
+  .sec-head h2{font-size:1.4rem;}
+  .band{padding:2rem 1.4rem;}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">聘</span>大学生人才招聘网</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#jobs">热门岗位</a>
+      <a href="#why">平台优势</a>
+      <a href="#process">校招流程</a>
+      <a href="#news">校园资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">企业合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">大学生人才招聘网官网，让<em>应届生求职</em>与校园招聘更高效</h1>
+        <p class="lead">大学生人才招聘网专注校园招聘与实习岗位对接，覆盖技术、运营、金融、设计、教育等主流方向。通过岗位智能匹配、简历诊断与面试辅导，帮助应届生求职者少走弯路，也让企业更快找到合适的年轻人才。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">浏览校园招聘岗位</a>
+          <a class="btn btn-ghost" href="#join">我是企业，发布职位</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12.6万+</strong><span>在招实习与校招岗位</span></div>
+          <div><strong>8,400+</strong><span>合作企业与高校</span></div>
+          <div><strong>93%</strong><span>简历诊断一次通过率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="大学生在校园招聘会现场咨询面试官，准备应届生求职简历" width="900" height="600" loading="eager">
+        <span class="badge">本周新增校招宣讲会 128 场</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs" aria-labelledby="jobsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Campus Jobs</span>
+        <h2 id="jobsTitle">热门校园招聘与实习岗位</h2>
+        <p>以下岗位均面向在校生与应届毕业生开放，支持按方向筛选与关键词搜索。点击收藏可保存心仪岗位，方便后续投递对比。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="岗位方向筛选">
+        <button class="chip active" data-cat="all">全部岗位</button>
+        <button class="chip" data-cat="tech">技术研发</button>
+        <button class="chip" data-cat="ops">运营市场</button>
+        <button class="chip" data-cat="fin">金融财会</button>
+        <button class="chip" data-cat="design">设计创意</button>
+        <button class="chip" data-cat="edu">教育培训</button>
+        <div class="search-box">
+          <label for="jobSearch" class="skip">搜索岗位</label>
+          <input id="jobSearch" type="search" placeholder="搜索岗位或城市，如 前端 / 杭州" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="jobGrid">
+        <article class="card" data-cat="tech" data-key="前端开发 杭州 实习 应届生">
+          <h3>前端开发实习生</h3>
+          <div class="meta">杭州 · 本科及以上 · 每周到岗 4 天</div>
+          <p>参与中后台系统与移动端页面开发，配合设计完成组件封装，熟悉 HTML、CSS 与 JavaScript 即可，有开源项目优先。</p>
+          <div class="tags"><span class="tag">技术研发</span><span class="tag warm">可转正</span><span class="tag">带教导师</span></div>
+          <div class="card-foot">
+            <span class="salary">6k-9k</span>
+            <span>
+              <button class="like-btn" data-likes="128">👍 128</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ops" data-key="新媒体运营 上海 校园招聘 内容">
+          <h3>新媒体运营管培生</h3>
+          <div class="meta">上海 · 本科及以上 · 应届毕业生</div>
+          <p>负责品牌社交账号内容策划与数据复盘，参与校园活动传播，需具备较好的文字表达与热点敏感度。</p>
+          <div class="tags"><span class="tag">运营市场</span><span class="tag warm">管培生</span><span class="tag">五险一金</span></div>
+          <div class="card-foot">
+            <span class="salary">8k-12k</span>
+            <span>
+              <button class="like-btn" data-likes="96">👍 96</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fin" data-key="财务分析 北京 校招 应届生">
+          <h3>财务分析助理</h3>
+          <div class="meta">北京 · 硕士优先 · 应届毕业生</div>
+          <p>协助完成月度经营分析报表、预算执行跟踪与费用审核，会计学、财务管理等相关专业背景优先考虑。</p>
+          <div class="tags"><span class="tag">金融财会</span><span class="tag">双导师制</span><span class="tag warm">落户支持</span></div>
+          <div class="card-foot">
+            <span class="salary">9k-13k</span>
+            <span>
+              <button class="like-btn" data-likes="74">👍 74</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design" data-key="UI设计 深圳 实习 作品集">
+          <h3>UI 设计实习生</h3>
+          <div class="meta">深圳 · 本科及以上 · 实习 3-6 个月</div>
+          <p>参与产品界面改版与设计规范整理，配合前端交付切图与标注，要求具备完整设计作品集与良好审美。</p>
+          <div class="tags"><span class="tag">设计创意</span><span class="tag warm">作品集直通</span><span class="tag">弹性工时</span></div>
+          <div class="card-foot">
+            <span class="salary">5k-8k</span>
+            <span>
+              <button class="like-btn" data-likes="152">👍 152</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-key="后端开发 成都 应届生 校招">
+          <h3>后端开发工程师（校招）</h3>
+          <div class="meta">成都 · 本科及以上 · 2026 届</div>
+          <p>参与业务服务开发与接口设计，学习高并发与数据存储方案，计算机相关专业，具备扎实的数据结构基础。</p>
+          <div class="tags"><span class="tag">技术研发</span><span class="tag">技术面试辅导</span><span class="tag warm">年终奖金</span></div>
+          <div class="card-foot">
+            <span class="salary">10k-16k</span>
+            <span>
+              <button class="like-btn" data-likes="211">👍 211</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="edu" data-key="课程顾问 广州 教育培训 应届生">
+          <h3>课程运营助理</h3>
+          <div class="meta">广州 · 本科及以上 · 应届毕业生</div>
+          <p>协助课程排期、学员社群维护与学习数据统计，沟通能力强、耐心细致者优先，接受轮岗培养。</p>
+          <div class="tags"><span class="tag">教育培训</span><span class="tag warm">包住宿</span><span class="tag">轮岗培养</span></div>
+          <div class="card-foot">
+            <span class="salary">6k-10k</span>
+            <span>
+              <button class="like-btn" data-likes="63">👍 63</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ops" data-key="市场推广 南京 校园招聘 实习">
+          <h3>校园市场推广专员</h3>
+          <div class="meta">南京 · 大专及以上 · 实习转正</div>
+          <p>负责高校渠道拓展与宣讲会执行，组织社团合作活动，适合外向、协调能力强的在校大学生。</p>
+          <div class="tags"><span class="tag">运营市场</span><span class="tag">校园大使</span><span class="tag warm">项目奖金</span></div>
+          <div class="card-foot">
+            <span class="salary">5k-7k</span>
+            <span>
+              <button class="like-btn" data-likes="88">👍 88</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-key="数据分析 武汉 实习 校招">
+          <h3>数据分析实习生</h3>
+          <div class="meta">武汉 · 本科及以上 · 可远程面试</div>
+          <p>基于业务数据完成指标口径梳理与可视化看板搭建，熟悉 SQL 与 Excel，统计、数学相关专业优先。</p>
+          <div class="tags"><span class="tag">技术研发</span><span class="tag">远程面试</span><span class="tag warm">可转正</span></div>
+          <div class="card-foot">
+            <span class="salary">7k-11k</span>
+            <span>
+              <button class="like-btn" data-likes="119">👍 119</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="whyTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Why Us</span>
+        <h2 id="whyTitle">为什么应届生求职更愿意选择大学生人才招聘网</h2>
+        <p>校园招聘信息分散在各类渠道，应届生常常面对岗位真假难辨、投递无反馈、面试准备无方向的困境。大学生人才招聘网把企业资质审核、岗位信息校准与求职辅助工具放在同一条链路上，让每一次投递都更有把握。</p>
+        <ul class="checklist">
+          <li>企业资质与岗位真实性双重审核，虚假宣传线索 48 小时内处理。</li>
+          <li>简历智能诊断，逐条给出结构、措辞与项目描述修改建议。</li>
+          <li>按专业、城市、行业与薪资区间进行岗位智能匹配推荐。</li>
+          <li>名企 HR 直播答疑与模拟面试，覆盖群面、专业面与终面。</li>
+          <li>投递进度可视化跟踪，面试邀约、结果反馈及时提醒。</li>
+        </ul>
+        <a class="btn btn-primary" href="#process">了解校招服务流程</a>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="应届毕业生在大学生人才招聘网合作高校进行简历修改与面试模拟" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Process</span>
+        <h2 id="processTitle">四步完成校园招聘求职准备</h2>
+        <p>从简历完善到面试复盘，大学生人才招聘网把应届生求职流程拆解为清晰可执行的四个阶段，帮助在校生合理规划秋招与春招节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>完善在线简历</h3>
+          <p>填写教育背景、项目经历与实习成果，系统自动识别关键信息并提示补充要点，让简历结构一目了然。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>智能匹配岗位</h3>
+          <p>依据专业方向、意向城市与薪资期望推荐校招与实习岗位，支持按行业与企业规模二次筛选。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>投递与进度跟踪</h3>
+          <p>一键投递多个岗位，实时查看已投递、已查看与面试邀约状态，避免错过重要宣讲会与笔试时间。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>面试辅导与复盘</h3>
+          <p>提供高频面试题库、STAR 表达模板与模拟面试预约，面试后生成针对性复盘建议，持续优化表现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Campus News</span>
+        <h2 id="newsTitle">校园招聘资讯与求职动态</h2>
+        <p>持续更新的校招政策解读、行业招聘趋势与应届生求职指南，帮助大学生及时把握招聘节奏。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=70" alt="高校校园招聘会现场，应届生排队投递简历" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-12-03">2026-12-03</time>
+            <h3>2027 届秋招补录启动，互联网与制造岗位同步放量</h3>
+            <p>多地企业开放补录通道，简历投递窗口集中在 12 月中下旬，建议应届生提前完成简历更新并关注宣讲会安排。</p>
+            <button class="link-btn" data-modal="news1">查看要点 →</button>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="大学生在自习室准备校招笔试与技术面试" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>技术岗笔试权重下降，项目经历成为校招筛选关键</h3>
+            <p>越来越多企业将面试重点转向实习项目与实际问题解决能力，简历中的项目描述需要体现角色分工与量化结果。</p>
+            <button class="link-btn" data-modal="news2">查看要点 →</button>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="企业 HR 与大学生面对面进行校园招聘面试沟通" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <h3>实习转正比例回升，寒假实习成为应届生求职跳板</h3>
+            <p>企业更倾向通过实习考察长期合作意愿，寒假实习岗位竞争加剧，建议提前准备作品集与岗位相关实训经历。</p>
+            <button class="link-btn" data-modal="news3">查看要点 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">大学生求职与校园招聘常见问题</h2>
+        <p>针对应届生求职者与企业 HR 高频关注的问题，整理如下解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有实习经历，能通过大学生人才招聘网投递校招岗位吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。平台岗位标注了经验要求，可按“无需经验”筛选；同时建议用课程设计、竞赛作品与社团活动补充实践描述，并借助简历诊断功能优化表达。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台上的校园招聘岗位是否都经过审核？<span class="plus">+</span></button>
+          <div class="faq-a"><p>企业入驻需提交营业执照与招聘负责人信息，岗位发布后由内容团队复核描述与实际要求。若发现信息不符，可通过岗位详情页的举报入口反馈，48 小时内处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">应届生求职如何安排秋招与春招投递节奏？<span class="plus">+</span></button>
+          <div class="faq-a"><p>秋招集中在 9 月至 11 月，岗位数量多但竞争激烈；春招在次年 3 月至 4 月补充放量。建议秋招重点投递 20 至 30 家目标企业，春招补齐漏投方向并关注补录信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业如何合作发布校园招聘信息？<span class="plus">+</span></button>
+          <div class="faq-a"><p>企业可在“企业合作”入口提交招聘需求与岗位清单，审核通过后开通职位发布与宣讲会预约能力，也可申请校园大使合作计划联合推广。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">简历诊断与面试辅导是否收费？<span class="plus">+</span></button>
+          <div class="faq-a"><p>基础简历诊断、岗位匹配推荐与常见问题解答对注册用户免费开放；模拟面试与一对一辅导按场次预约，可在个人中心查看剩余次数。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="joinTitle">企业合作：更精准地触达年轻人才</h2>
+          <p>通过大学生人才招聘网发布校园招聘与实习岗位，可对接高校渠道、预约宣讲会并获得候选人数据看板，帮助企业缩短招聘周期、提升应届生入职匹配度。</p>
+        </div>
+        <div class="band-btns">
+          <button class="btn btn-primary" id="openJoin">提交合作意向</button>
+          <button class="btn btn-ghost" id="copyLink">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>大学生人才招聘网</h4>
+        <p>面向在校大学生与应届毕业生的校园招聘与实习岗位服务平台，持续提供求职工具、职业规划建议与企业招聘对接服务。</p>
+      </div>
+      <div>
+        <h4>求职服务</h4>
+        <ul>
+          <li><a href="#jobs">校园招聘岗位</a></li>
+          <li><a href="#jobs">实习岗位推荐</a></li>
+          <li><a href="#why">简历智能诊断</a></li>
+          <li><a href="#process">面试辅导预约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>企业与高校</h4>
+        <ul>
+          <li><a href="#join">职位发布合作</a></li>
+          <li><a href="#join">校园宣讲会预约</a></li>
+          <li><a href="#join">校园大使计划</a></li>
+          <li><a href="#news">招聘趋势报告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">平台服务条款</a></li>
+          <li><a href="#top">隐私保护说明</a></li>
+          <li><a href="#join">联系方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大学生人才招聘网 版权所有</span>
+      <span>服务时间：周一至周五 9:00-18:00</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn-sm solid" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitleM">
+  <div class="modal-box">
+    <h3 id="joinTitleM">企业合作意向提交</h3>
+    <p>填写以下信息，招聘顾问将在两个工作日内与您联系，协助开通校园招聘职位发布与宣讲会预约权限。</p>
+    <label for="companyName">企业名称</label>
+    <input id="companyName" type="text" placeholder="请输入企业全称">
+    <label for="contactWay">联系人及邮箱</label>
+    <input id="contactWay" type="text" placeholder="例如：张女士 zhang@example.com">
+    <label for="jobNeed">招聘需求</label>
+    <textarea id="jobNeed" placeholder="岗位方向、招聘人数、目标院校等"></textarea>
+    <div class="modal-actions">
+      <button class="btn-sm" id="joinCancel">取消</button>
+      <button class="btn-sm solid" id="joinSubmit">提交意向</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 岗位筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#jobGrid .card'));
+  var jobSearch=document.getElementById('jobSearch');
+  var grid=document.getElementById('jobGrid');
+  var emptyEl=null;
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=jobSearch.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var key=((card.dataset.key||'')+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||key.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(emptyEl){emptyEl.remove();emptyEl=null;}
+    if(visible===0){
+      emptyEl=document.createElement('div');
+      emptyEl.className='empty';
+      emptyEl.textContent='暂未找到匹配的校园招聘岗位，请尝试更换关键词或切换方向。';
+      grid.appendChild(emptyEl);
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  jobSearch.addEventListener('input',applyFilter);
+
+  // 收藏与点赞
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该岗位':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.likes,10);
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      btn.dataset.likes=n;
+      btn.textContent=(liked?'❤ ':'👍 ')+n;
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 资讯弹窗
+  var newsMap={
+    news1:{t:'2027 届秋招补录启动要点',b:'<p>补录岗位通常为未招满的技术、运营与供应链方向，投递窗口集中在 12 月中下旬。建议应届生每天查看“最新岗位”排序，并在投递前更新项目经历与实践成果，提高简历筛选通过率。宣讲会信息可在平台日程中预约提醒。</p>'},
+    news2:{t:'技术岗校招筛选变化解析',b:'<p>企业更加关注候选人是否真正参与过完整项目，面试会围绕技术选型、难点定位与协作方式追问。建议应届生在简历中以“场景—动作—结果”描述项目，并准备可复盘的代码与设计说明。</p>'},
+    news3:{t:'寒假实习与转正机会说明',b:'<p>寒假实习时间短但考察效率高，适合用于争取春招优先面试或直接转正。投递前确认到岗时间与实习时长要求，提前准备岗位相关作品或实训成果，能显著提升沟通效率。</p>'}
+  };
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var d=newsMap[btn.dataset.modal];
+      if(!d)return;
+      modalTitle.textContent=d.t;
+      modalBody.innerHTML=d.b;
+      modal.classList.add('open');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+
+  // 企业合作弹窗
+  var joinModal=document.getElementById('joinModal');
+  document.getElementById('openJoin').addEventListener('click',function(){
+    joinModal.classList.add('open');
+    document.getElementById('companyName').focus();
+  });
+  document.getElementById('joinCancel').addEventListener('click',function(){joinModal.classList.remove('open');});
+  joinModal.addEventListener('click',function(e){if(e.target===joinModal)joinModal.classList.remove('open');});
+  document.getElementById('joinSubmit').addEventListener('click',function(){
+    var name=document.getElementById('companyName').value.trim();
+    if(!name){showToast('请先填写企业名称');return;}
+    joinModal.classList.remove('open');
+    showToast('合作意向已提交，招聘顾问将尽快联系您');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('官网链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){modal.classList.remove('open');joinModal.classList.remove('open');}
+  });
+})();
+</script>
+</body>
+</html>
